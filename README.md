@@ -27,6 +27,9 @@ My nvim set up
 
 ## Keybinds
 
+## Treesitter
+- za: open/close code folding
+
 ### System
 - Ctrl + y: system copy in nvim
 - Ctrl + Shift + c: copy in terminal
